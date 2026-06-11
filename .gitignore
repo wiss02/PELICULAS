@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+peliculas.db
+Entrega_API_Peliculas.docx
+generate_word.py
